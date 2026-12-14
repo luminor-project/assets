@@ -3,8 +3,9 @@
 Run `python3 build.py` in this directory (Python 3.9+ with numpy). The PNG writer and the rasterizer are below, so a
 rebuild needs no SVG renderer and gives the same bytes every time.
 
-Geometry is in the logo's own 32x32 viewBox. Like the original on luminorliving.com, a mark is one stroke of width
-3.2 with SVG's default butt ends and mitred corners, on a 32x32 tile with rx=5.
+Geometry is in the logo's own 32x32 viewBox, on a 32x32 tile with rx=5. Luminor's mark, as on luminorliving.com, is
+one stroke of width 3.2 with SVG's default butt ends and mitred corners. Kepler's mark is the capital K of Hanken
+Grotesk, the site's text and heading face, as a filled outline: `glyph.py` reads it from the font.
 """
 import struct
 import zlib
@@ -23,20 +24,48 @@ BORDER_DARK = "#33544E"  # --lum-border-strong in [data-theme="dark"]: the tile'
 STROKE = 3.2
 SIZES = (32, 64, 128, 256, 512, 1024)
 
-# Each mark: a polyline (one continuous path). A K has four free ends, so its path retraces itself; the retraced
-# segments lie exactly on top of each other.
-LUMINOR = [(7, 25), (7, 17), (15, 17), (15, 9), (25, 9)]
-KEPLER = {
-    "a-classic": [(10, 7), (10, 25), (10, 16), (23, 7), (10, 16), (23, 25)],
-    "b-stairs": [(10, 7), (10, 25), (10, 16), (16, 16), (16, 11), (22, 11), (22, 7), (22, 11), (16, 11), (16, 21),
-                 (22, 21), (22, 25)],
-    "c-angular": [(11, 7), (11, 25), (11, 16), (20, 7), (24, 7), (20, 7), (11, 16), (20, 25), (24, 25)],
-}
+LUMINOR = [(7, 25), (7, 17), (15, 17), (15, 9), (25, 9)]  # a stroke
+
+# Hanken Grotesk ExtraBold (800, the site's heading weight), Version 3.013, from Google Fonts; SIL Open Font License.
+# `python3 glyph.py <font>.ttf K` prints these contours, in font units (1000 per em, y up). All three are convex
+# and straight-edged: the stem and the two arms, overlapping.
+K_800 = [
+    [(178, 206), (178, 387), (470, 697), (663, 697)],
+    [(63, 0), (63, 697), (206, 697), (206, 0)],
+    [(495, 0), (280, 343), (387, 442), (665, 0)],
+]
+K_CAP = 18  # the K's height in the tile, from y 7 to 25: about the Luminor mark's (from 7.4 to 25)
+
+
+def place(contours, cap=K_CAP):
+    """The glyph's contours in the tile: scaled to cap units tall, its bounds centred, y down."""
+    for c in contours:  # the rasterizer fills each contour as a convex polygon
+        turns = [(bx - ax) * (cy - by) - (by - ay) * (cx - bx)
+                 for (ax, ay), (bx, by), (cx, cy) in zip(c, c[1:] + c[:1], c[2:] + c[:2])]
+        assert all(t > 0 for t in turns) or all(t < 0 for t in turns), f"not convex: {c}"
+    xs = [x for c in contours for x, _ in c]
+    ys = [y for c in contours for _, y in c]
+    scale = cap / (max(ys) - min(ys))
+    left = 16 - (max(xs) - min(xs)) * scale / 2
+    top = 16 - cap / 2
+    return [[(round(left + (x - min(xs)) * scale, 2), round(top + (max(ys) - y) * scale, 2)) for x, y in c]
+            for c in contours]
+
+
+KEPLER = place(K_800)  # filled polygons
 
 
 def path_d(points):
     (x0, y0), rest = points[0], points[1:]
     return f"M{x0:g} {y0:g}" + "".join(f"L{x:g} {y:g}" for x, y in rest)
+
+
+def polygons_d(polygons):
+    return "".join(f"M{p[0][0]:g} {p[0][1]:g}" + "".join(f"L{x:g} {y:g}" for x, y in p[1:]) + "Z" for p in polygons)
+
+
+def is_stroke(mark):
+    return isinstance(mark[0][0], (int, float))
 
 
 def svg(points, tile=True, dark=False):
@@ -46,7 +75,10 @@ def svg(points, tile=True, dark=False):
         if dark:
             parts.append(f'<rect x="0.5" y="0.5" width="31" height="31" rx="4.5" fill="none" stroke="{BORDER_DARK}"/>')
     colour = SIGNAL_DARK if dark else SIGNAL
-    parts.append(f'<path d="{path_d(points)}" fill="none" stroke="{colour}" stroke-width="{STROKE:g}"/>')
+    if is_stroke(points):
+        parts.append(f'<path d="{path_d(points)}" fill="none" stroke="{colour}" stroke-width="{STROKE:g}"/>')
+    else:
+        parts.append(f'<path d="{polygons_d(points)}" fill="{colour}"/>')
     return "".join(parts) + "</svg>\n"
 
 
@@ -127,7 +159,7 @@ def render(size, points, tile, dark, background):
         if dark:
             over(coverage(size, lambda x, y: rounded_rect(x, y, 0, 0, 32, 5) & ~rounded_rect(x, y, 1, 1, 30, 4)),
                  BORDER_DARK)
-    pieces = stroke_pieces(points)
+    pieces = stroke_pieces(points) if is_stroke(points) else points
     over(coverage(size, lambda x, y: np.logical_or.reduce([convex(x, y, piece) for piece in pieces])),
          SIGNAL_DARK if dark else SIGNAL)
     rgba = np.dstack([np.round(colour), np.round(alpha * 255)]).astype(np.uint8)
@@ -169,8 +201,8 @@ def write(folder, name, points):
 
 
 def preview():
-    """The three K variants beside the Luminor logo at 16, 32 and 64 px, on a light and a dark page."""
-    marks = [LUMINOR] + list(KEPLER.values())
+    """The Luminor logo and the Kepler K at 16, 32 and 64 px, on a light and a dark page."""
+    marks = [LUMINOR, KEPLER]
     pad, sizes = 16, (16, 32, 64)
     width = pad + sum(s + pad for s in sizes) * len(marks)
     height = pad + (max(sizes) + pad) * 2
@@ -191,6 +223,5 @@ def preview():
 
 if __name__ == "__main__":
     write(HERE / "luminor", "luminor", LUMINOR)
-    for variant, points in KEPLER.items():
-        write(HERE / "kepler" / "variants" / variant, f"kepler-{variant}", points)
-    (HERE / "kepler" / "variants" / "preview.png").write_bytes(png(preview()))
+    write(HERE / "kepler", "kepler", KEPLER)
+    (HERE / "preview.png").write_bytes(png(preview()))
