@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif">
   <title id="title">How we ship · Using Kepler as an example · Luminor Product Development Agency</title>
-  <desc id="description">Owners set direction. Ada coordinates members using Claude Code and Codex. Read stops 1 to 4 left to right, then 5 to 8 right to left. A cross-reviewed pull request to main stays open. Ada builds main-train from main with one squash commit per approved pull request and opens the train pull request. A failed gate is fixed on the passenger’s own branch, approved again, and the train is rebuilt. After a green run, independent approval and Ada’s go, main fast-forwards to the tested commit with a train tag and no merge commit; each passenger pull request closes with its commit, the train pull request shows merged, and main-train resets to main. Production deploys by workflow. Preprod follows main automatically. A separate team deploys it as its own playground.</desc>
+  <desc id="description">Owners set direction. Ada coordinates members using Claude Code and Codex. Read stops 1 to 4 left to right, then 5 to 8 right to left. A cross-reviewed pull request to main stays open. Ada builds train-main from main with one squash commit per approved pull request and opens the train pull request. A failed gate is fixed on the passenger’s own branch, approved again, and the train is rebuilt. After a green run, independent approval and Ada’s go, main fast-forwards to the tested commit with the train-main-N tag and no merge commit; each passenger pull request closes with its commit, the train pull request shows merged, and train-main resets to main. Production deploys by workflow. Preprod follows main automatically. A separate team deploys it as its own playground.</desc>
   <rect x="0" y="0" width="1440" height="1080" rx="0" fill="#fbfaf5"/>
   <rect x="0" y="0" width="1440" height="248" rx="0" fill="#10283e"/>
   <path d="M54 73l20 -40" fill="none" stroke="#ffd05d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
@@ -63,7 +63,7 @@
   <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">One issue, one assignee</text>
   <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Big issue? Use sub-issues.</text>
   <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">The owners fill the milestone</text>
-  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">“Main Train N”.</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">“train-main-N”.</text>
   </g>
   <g id="stop-2" transform="translate(526 323)">
   <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
@@ -92,7 +92,7 @@
   <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
   <path d="M-21 -11L0 -21 21 -11 0 -1Z M-21 1L0 11 21 1 M-21 12L0 22 21 12" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">4  Build the train</text>
-  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="700" fill="#40586a">Ada builds main-train:</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="700" fill="#40586a">Ada builds train-main:</text>
   <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">main plus one squash</text>
   <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">commit per approved PR.</text>
   <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Reset to main after a train.</text>
@@ -102,8 +102,8 @@
   <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
   <path d="M-17 13V-14Q-17 -21 -10 -21H10Q17 -21 17 -14V13Z M-17 0H17 M0 0V-21 M-11 13L-18 21 M11 13L18 21 M-10 7h2 M8 7h2" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">5  Train PR</text>
-  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Ada opens it to main,</text>
-  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">linked to the milestone.</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Ada opens train-main-N</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">to main for that milestone.</text>
   <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">It shows merged once</text>
   <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">main reaches its head.</text>
   </g>
@@ -128,7 +128,7 @@
   <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Approval, then Ada’s go.</text>
   <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">main moves to the tested</text>
   <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">commit. No merge commit.</text>
-  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Tag train-N.</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Tag train-main-N.</text>
   </g>
   <g id="stop-8" transform="translate(186 698)">
   <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
