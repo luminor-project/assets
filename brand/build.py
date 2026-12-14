@@ -83,8 +83,9 @@ def place_outline(contours, cap):
 
 
 # The Luminor mark full-bleed: the stroke's bounds (5.4 to 25 across, 7.4 to 25 down) centred, and the whole mark,
-# stroke width included, scaled to 0.97, the largest hundredth that keeps it inside the safe circle below.
-LUMINOR_FIT = (0.97, 15.2, 16.2)
+# stroke width included, scaled to 0.90: its far corners reach 11.85 units, about the K's 11.89, leaving a visible gap
+# inside the safe circle below.
+LUMINOR_FIT = (0.90, 15.2, 16.2)
 
 TEST_RUNNER = place_outline(T_800 + [[(x + T_ADVANCE, y, on) for x, y, on in c] for c in R_800], TR_CAP)
 

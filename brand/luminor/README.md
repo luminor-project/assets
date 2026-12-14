@@ -16,7 +16,7 @@ The mark from [luminorliving.com](https://www.luminorliving.com): a rising "L" s
 
 The PNGs come in 32, 64, 128, 256, 512 and 1024 px.
 
-The full-bleed version is for places that round or crop the icon themselves: GitHub, iOS and Android's maskable icons. Its mark is the logo's path unchanged, centred by its bounds and scaled to 0.97 with its stroke, so that it stays inside a circle of 40% of the size around the centre. Its two far corners reach 12.78 of the 12.8 units, and `build.py` checks it.
+The full-bleed version is for places that round or crop the icon themselves: GitHub, iOS and Android's maskable icons. Its mark is the logo's path unchanged, centred by its bounds and scaled to 0.90 with its stroke, so that it stays well inside a circle of 40% of the size around the centre. Its two far corners reach 11.85 of the 12.8 units, about as far as the Kepler K's (11.89), and `build.py` checks that they stay inside.
 
 ## Colours
 
