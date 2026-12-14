@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="965" viewBox="0 0 1440 965" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif">
 <title id="title">How a train lands · One commit per package</title>
-<desc id="description">Train 4 carries Feature H, Feature I, Bugfix K and Chore L. Approved pull requests stay open against main. A red gate sends Feature I to its own branch for repair and fresh approval. Rebuild and test again. After a green run, approval and the lead’s go, main advances to the tested commit. Tag the tip and close each pull request with its commit.</desc>
+<desc id="description">In this example, train-main-17 carries Feature H, Feature I, Bugfix K and Chore L. Approved pull requests stay open against main. A red gate sends Feature I to its own branch for repair and fresh approval. Rebuild and test again. After a green run, approval and the lead’s go, main advances to the tested commit. Tag the tip and close each pull request with its commit.</desc>
 <rect x="0" y="0" width="1440" height="965" rx="0" fill="#fbfaf5"/>
 <rect x="0" y="0" width="1440" height="256" rx="0" fill="#10283e"/>
 <path d="M54 73l20 -40" fill="none" stroke="#ffd05d" stroke-width="9" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -11,26 +11,26 @@
 <text x="1382" y="63" text-anchor="end" font-size="15" font-weight="700" letter-spacing="1.5" fill="#74e2c6">LPDA   /   LUMINOR PRODUCT DEVELOPMENT AGENCY</text>
 <path d="M56 104H1384" fill="none" stroke="#345065" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="57" y="178" text-anchor="start" font-size="29" font-weight="700" letter-spacing="0" fill="white">main</text>
-<path d="M155 169H1202" fill="none" stroke="#74e2c6" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155 169H1172" fill="none" stroke="#74e2c6" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="192" cy="169" r="9" fill="#10283e" stroke="#d9e7ef" stroke-width="3"/>
 <text x="192" y="209" text-anchor="middle" font-size="19" font-weight="400" letter-spacing="0" fill="#d9e7ef">Previous tip</text>
 <text x="380" y="145" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="0" fill="white">Feature H</text>
 <circle cx="380" cy="169" r="13" fill="#74e2c6" stroke="#10283e" stroke-width="4"/>
-<text x="380" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: 4</text>
+<text x="380" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: main-17</text>
 <text x="625" y="145" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="0" fill="white">Feature I</text>
 <circle cx="625" cy="169" r="13" fill="#ffd05d" stroke="#10283e" stroke-width="4"/>
-<text x="625" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: 4</text>
+<text x="625" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: main-17</text>
 <text x="870" y="145" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="0" fill="white">Bugfix K</text>
 <circle cx="870" cy="169" r="13" fill="#74e2c6" stroke="#10283e" stroke-width="4"/>
-<text x="870" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: 4</text>
+<text x="870" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: main-17</text>
 <text x="1115" y="145" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="0" fill="white">Chore L</text>
 <circle cx="1115" cy="169" r="13" fill="#74e2c6" stroke="#10283e" stroke-width="4"/>
-<text x="1115" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: 4</text>
-<path d="M1193 160l10 9 -10 9" fill="none" stroke="#74e2c6" stroke-width="3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1223" y="145" width="153" height="48" rx="24" fill="#ffd05d"/>
-<text x="1300" y="177" text-anchor="middle" font-size="25" font-weight="700" letter-spacing="0" fill="#10283e">train-4</text>
-<text x="1300" y="221" text-anchor="middle" font-size="18" font-weight="400" letter-spacing="0" fill="#d9e7ef">Tag on the tip</text>
-<text x="748" y="239" text-anchor="middle" font-size="18" font-weight="400" letter-spacing="0" fill="#74e2c6">Each commit carries the train number in its trailer.</text>
+<text x="1115" y="209" text-anchor="middle" font-size="20" font-weight="400" letter-spacing="0" fill="#d9e7ef">Train: main-17</text>
+<path d="M1163 160l10 9 -10 9" fill="none" stroke="#74e2c6" stroke-width="3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1193" y="145" width="193" height="48" rx="24" fill="#ffd05d"/>
+<text x="1290" y="177" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="0" fill="#10283e">train-main-17</text>
+<text x="1290" y="221" text-anchor="middle" font-size="18" font-weight="400" letter-spacing="0" fill="#d9e7ef">Tag on the tip</text>
+<text x="748" y="239" text-anchor="middle" font-size="18" font-weight="400" letter-spacing="0" fill="#74e2c6">Each commit carries the target and number in its trailer.</text>
 <path d="M240 331H1310Q1374 331 1374 395V670Q1374 734 1310 734H240" fill="none" stroke="#1966ad" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M1374 551V670Q1374 734 1310 734H240" fill="none" stroke="#007660" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M240 339H1310Q1366 339 1366 395V670Q1366 726 1310 726H240" fill="none" stroke="#1966ad" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -55,7 +55,7 @@
 <g transform="translate(680 335)">
 <path d="M-20 -9l20 -11 20 11L0 2Z M-20 1L0 12 20 1M-20 11L0 22 20 11" fill="none" stroke="white" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="680" y="416" text-anchor="middle" font-size="29" font-weight="700" letter-spacing="0" fill="#10283e">2  Build main-train</text>
+<text x="680" y="416" text-anchor="middle" font-size="29" font-weight="700" letter-spacing="0" fill="#10283e">2  Build train-main</text>
 <text x="680" y="452" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Start at main. Squash each approved</text>
 <text x="680" y="481" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">PR into one commit, in order.</text>
 <text x="680" y="510" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Force-push the generated branch.</text>
@@ -64,7 +64,7 @@
 <path d="M-19 18V-17H19V18M-19 -6H19M-9 -16l-7 9M6 -16l-7 9M18 -16l-6 9" fill="none" stroke="white" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text x="1120" y="416" text-anchor="middle" font-size="29" font-weight="700" letter-spacing="0" fill="#10283e">3  Run the gate</text>
-<text x="1120" y="452" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Ada opens the train PR to main.</text>
+<text x="1120" y="452" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Ada opens PR train-main-17 to main.</text>
 <text x="1120" y="481" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Test its exact head on a remote runner.</text>
 <text x="1120" y="510" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">A failure stops the train.</text>
 <rect x="55" y="539" width="1240" height="115" rx="18" fill="#fce9e2"/>
@@ -72,7 +72,7 @@
 <path d="M671 533l9 -10 9 10" fill="none" stroke="#bf3b34" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="83" y="573" text-anchor="start" font-size="18" font-weight="700" letter-spacing="1.5" fill="#bf3b34">RED   /   FEATURE I</text>
 <text x="83" y="608" text-anchor="start" font-size="25" font-weight="700" letter-spacing="0" fill="#10283e">Fix it on its branch</text>
-<text x="83" y="636" text-anchor="start" font-size="20" font-weight="400" letter-spacing="0" fill="#345065">Never edit main-train directly.</text>
+<text x="83" y="636" text-anchor="start" font-size="20" font-weight="400" letter-spacing="0" fill="#345065">Never edit train-main directly.</text>
 <text x="508" y="602" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="0" fill="#bf3b34">New approval</text>
 <text x="798" y="602" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="0" fill="#bf3b34">Rebuild</text>
 <text x="1100" y="602" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="0" fill="#bf3b34">Test again</text>
@@ -100,7 +100,7 @@
 </g>
 <text x="680" y="811" text-anchor="middle" font-size="29" font-weight="700" letter-spacing="0" fill="#10283e">5  Fast-forward main</text>
 <text x="680" y="847" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Move main to the exact tested commit.</text>
-<text x="680" y="876" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Add the annotated tag train-4.</text>
+<text x="680" y="876" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Add the annotated tag train-main-17.</text>
 <text x="680" y="905" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">No merge commit is created.</text>
 <circle cx="240" cy="730" r="42" fill="#007660" stroke="#fbfaf5" stroke-width="6"/>
 <g transform="translate(240 730)">
