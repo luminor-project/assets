@@ -14,8 +14,17 @@ Hanken Grotesk is © 2021 The Hanken Grotesk Project Authors, under the [SIL Ope
 | `png/kepler-on-light-<size>.png` | the logo on the light page colour |
 | `png/kepler-dark-on-dark-<size>.png` | the dark version on the dark page colour |
 | `png/kepler-mark-<size>.png` | the K alone, transparent |
+| `kepler-full-bleed.svg`, `png/kepler-full-bleed-<size>.png` | app icons: the K on a square tile without rounded corners, at 180, 192 and 512 px |
 
 The PNGs come in 32, 64, 128, 256, 512 and 1024 px. The tile and the colours are the Luminor logo's (see [`../luminor/README.md`](../luminor/README.md)).
+
+## App icons
+
+iOS, iPadOS and macOS round an app icon's corners themselves, and Android crops a maskable web app icon to its own shape. A tile with its own rounded corners would fight that mask, so the app icon is full-bleed: the K on a square `#122E2B` tile, edge to edge.
+- **`apple-touch-icon`:** the 180 px PNG.
+- **Web manifest:** the 192 and 512 px PNGs with `"purpose": "maskable"`.
+
+A maskable icon may lose everything outside a circle of 40% of its size around the centre. The K, at the same size and place as on the rounded tile, reaches 11.89 of the 12.8 units allowed, and `build.py` checks that it stays inside.
 
 ## How the K sits in the tile
 
