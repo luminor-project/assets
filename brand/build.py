@@ -54,6 +54,36 @@ def place(contours, cap=K_CAP):
 
 KEPLER = place(K_800)  # filled polygons
 
+# "TR" for the test runner's GitHub App: T and R of the same font, as `glyph.py` prints them, each point (x, y,
+# on_curve). The R has quadratic curves and a counter, so these are outlines, filled by the nonzero rule as in the font.
+# The font kerns nothing between T and R, so the R starts at the T's advance.
+T_800 = [[(219, 0, 1), (219, 569, 1), (9, 569, 1), (9, 697, 1), (573, 697, 1), (573, 569, 1), (364, 569, 1),
+          (364, 0, 1)]]
+R_800 = [
+    [(63, 0, 1), (63, 697, 1), (301, 697, 1), (387, 697, 0), (492, 647, 0), (541, 555, 0), (541, 493, 1),
+     (541, 394, 0), (428, 288, 0), (325, 282, 1), (299, 282, 0), (249, 282, 0), (233, 282, 1), (206, 282, 1),
+     (206, 0, 1)],
+    [(438, 0, 1), (265, 298, 1), (412, 315, 1), (604, 0, 1)],
+    [(206, 410, 1), (286, 410, 1), (315, 410, 0), (366, 422, 0), (397, 457, 0), (397, 491, 1), (397, 526, 0),
+     (366, 559, 0), (315, 569, 0), (286, 569, 1), (206, 569, 1)],
+]
+T_ADVANCE = 583
+TR_CAP = 13  # the letters' height in the tile: the largest whole number that keeps "TR" inside the safe zone below
+
+
+def place_outline(contours, cap):
+    """Outline contours in the tile: scaled to cap units tall, their bounds centred, y down, curves kept."""
+    xs = [x for c in contours for x, _, _ in c]
+    ys = [y for c in contours for _, y, _ in c]
+    scale = cap / (max(ys) - min(ys))
+    left = 16 - (max(xs) - min(xs)) * scale / 2
+    top = 16 - cap / 2
+    return [[(round(left + (x - min(xs)) * scale, 2), round(top + (max(ys) - y) * scale, 2), on) for x, y, on in c]
+            for c in contours]
+
+
+TEST_RUNNER = place_outline(T_800 + [[(x + T_ADVANCE, y, on) for x, y, on in c] for c in R_800], TR_CAP)
+
 
 def path_d(points):
     (x0, y0), rest = points[0], points[1:]
@@ -68,6 +98,61 @@ def is_stroke(mark):
     return isinstance(mark[0][0], (int, float))
 
 
+def is_outline(mark):
+    return not is_stroke(mark) and len(mark[0][0]) == 3
+
+
+def segments(contour):
+    """A TrueType contour as segments: ("L", end) or ("Q", control, end), starting from its first on-curve point.
+    Two off-curve points in a row imply an on-curve point halfway between them."""
+    start = next(i for i, point in enumerate(contour) if point[2])
+    points = contour[start:] + contour[:start]
+    first, out, control = points[0][:2], [], None
+    for x, y, on in points[1:] + points[:1]:
+        if on:
+            out.append(("Q", control, (x, y)) if control else ("L", (x, y)))
+            control = None
+        elif control:
+            mid = ((control[0] + x) / 2, (control[1] + y) / 2)
+            out.append(("Q", control, mid))
+            control = (x, y)
+        else:
+            control = (x, y)
+    return first, out
+
+
+def outline_d(contours):
+    parts = []
+    for contour in contours:
+        (x0, y0), segs = segments(contour)
+        parts.append(f"M{x0:g} {y0:g}")
+        for seg in segs[:-1] if segs[-1] == ("L", (x0, y0)) else segs:
+            if seg[0] == "L":
+                parts.append(f"L{seg[1][0]:g} {seg[1][1]:g}")
+            else:
+                parts.append(f"Q{seg[1][0]:g} {seg[1][1]:g} {round(seg[2][0], 3):g} {round(seg[2][1], 3):g}")
+        parts.append("Z")
+    return "".join(parts)
+
+
+def flatten(contour, steps=16):
+    """A contour as a polygon, each quadratic curve cut into steps straight pieces."""
+    (x0, y0), segs = segments(contour)
+    polygon, here = [(x0, y0)], (x0, y0)
+    for seg in segs:
+        if seg[0] == "L":
+            here = seg[1]
+            polygon.append(here)
+        else:
+            (cx, cy), (ex, ey) = seg[1], seg[2]
+            for i in range(1, steps + 1):
+                t = i / steps
+                polygon.append(((1 - t) ** 2 * here[0] + 2 * (1 - t) * t * cx + t * t * ex,
+                                (1 - t) ** 2 * here[1] + 2 * (1 - t) * t * cy + t * t * ey))
+            here = (ex, ey)
+    return polygon[:-1]
+
+
 def svg(points, tile=True, dark=False, corner=5):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">']
     if tile:
@@ -78,6 +163,8 @@ def svg(points, tile=True, dark=False, corner=5):
     colour = SIGNAL_DARK if dark else SIGNAL
     if is_stroke(points):
         parts.append(f'<path d="{path_d(points)}" fill="none" stroke="{colour}" stroke-width="{STROKE:g}"/>')
+    elif is_outline(points):
+        parts.append(f'<path d="{outline_d(points)}" fill="{colour}"/>')
     else:
         parts.append(f'<path d="{polygons_d(points)}" fill="{colour}"/>')
     return "".join(parts) + "</svg>\n"
@@ -102,6 +189,21 @@ def convex(x, y, polygon):
         pos &= cross >= 0
         neg &= cross <= 0
     return pos | neg
+
+
+def nonzero(x, y, polygons):
+    """Points inside polygons by the nonzero winding rule, as SVG and TrueType fill: a counter winds the other way."""
+    winding = np.zeros(x.shape, dtype=np.int16)
+    for polygon in polygons:
+        for (ax, ay), (bx, by) in zip(polygon, polygon[1:] + polygon[:1]):
+            if ay == by:
+                continue
+            side = (bx - ax) * (y - ay) - (by - ay) * (x - ax)
+            if ay < by:  # downward on the page, y growing
+                winding += ((ay <= y) & (y < by) & (side > 0)).astype(np.int16)
+            else:
+                winding -= ((by <= y) & (y < ay) & (side < 0)).astype(np.int16)
+    return winding != 0
 
 
 def stroke_pieces(points, width=STROKE, miter_limit=4.0):
@@ -160,9 +262,13 @@ def render(size, points, tile, dark, background, corner=5):
         if dark:
             over(coverage(size, lambda x, y: rounded_rect(x, y, 0, 0, 32, 5) & ~rounded_rect(x, y, 1, 1, 30, 4)),
                  BORDER_DARK)
-    pieces = stroke_pieces(points) if is_stroke(points) else points
-    over(coverage(size, lambda x, y: np.logical_or.reduce([convex(x, y, piece) for piece in pieces])),
-         SIGNAL_DARK if dark else SIGNAL)
+    if is_outline(points):
+        polygons = [flatten(contour) for contour in points]
+        inside = lambda x, y: nonzero(x, y, polygons)  # noqa: E731
+    else:
+        pieces = stroke_pieces(points) if is_stroke(points) else points
+        inside = lambda x, y: np.logical_or.reduce([convex(x, y, piece) for piece in pieces])  # noqa: E731
+    over(coverage(size, inside), SIGNAL_DARK if dark else SIGNAL)
     rgba = np.dstack([np.round(colour), np.round(alpha * 255)]).astype(np.uint8)
     return rgba
 
@@ -208,12 +314,14 @@ APP_ICON_SIZES = (180, 192, 512)
 SAFE_RADIUS = 0.4 * 32
 
 
-def write_full_bleed(folder, name, polygons):
+def write_full_bleed(folder, name, polygons, sizes=APP_ICON_SIZES):
     """The app icon: the mark on a square tile, as an SVG and PNGs at the app icon sizes."""
-    furthest = max(((x - 16) ** 2 + (y - 16) ** 2) ** 0.5 for polygon in polygons for x, y in polygon)
+    furthest = max(((p[0] - 16) ** 2 + (p[1] - 16) ** 2) ** 0.5 for polygon in polygons for p in polygon)
     assert furthest <= SAFE_RADIUS, f"the mark reaches {furthest:.2f} from the centre, beyond the safe zone"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "png").mkdir(exist_ok=True)
     (folder / f"{name}-full-bleed.svg").write_text(svg(polygons, corner=0), encoding="utf-8")
-    for size in APP_ICON_SIZES:
+    for size in sizes:
         rgba = render(size, polygons, tile=True, dark=False, background=None, corner=0)
         (folder / "png" / f"{name}-full-bleed-{size}.png").write_bytes(png(rgba))
 
@@ -239,8 +347,28 @@ def preview():
     return sheet
 
 
+def preview_full_bleed(mark, sizes=(32, 64, 200)):
+    """A full-bleed icon at the sizes it is shown at, on a light and a dark page."""
+    pad = 16
+    width = pad + sum(s + pad for s in sizes)
+    height = (max(sizes) + pad) * 2
+    sheet = np.zeros((height, width, 4), dtype=np.uint8)
+    sheet[..., 3] = 255
+    for row, page in enumerate([SURFACE, SURFACE_DARK]):
+        top = row * (max(sizes) + pad)
+        sheet[top:top + max(sizes) + pad, :, :3] = rgb(page)
+        x = pad
+        for s in sizes:
+            y = top + pad // 2 + (max(sizes) - s) // 2
+            sheet[y:y + s, x:x + s] = render(s, mark, tile=True, dark=False, background=page, corner=0)
+            x += s + pad
+    return sheet
+
+
 if __name__ == "__main__":
     write(HERE / "luminor", "luminor", LUMINOR)
     write(HERE / "kepler", "kepler", KEPLER)
     write_full_bleed(HERE / "kepler", "kepler", KEPLER)
     (HERE / "preview.png").write_bytes(png(preview()))
+    write_full_bleed(HERE / "test-runner", "test-runner", TEST_RUNNER, sizes=(200, 512, 1024))
+    (HERE / "test-runner" / "preview.png").write_bytes(png(preview_full_bleed(TEST_RUNNER)))
