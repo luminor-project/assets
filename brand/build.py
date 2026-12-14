@@ -82,6 +82,10 @@ def place_outline(contours, cap):
             for c in contours]
 
 
+# The Luminor mark full-bleed: the stroke's bounds (5.4 to 25 across, 7.4 to 25 down) centred, and the whole mark,
+# stroke width included, scaled to 0.97, the largest hundredth that keeps it inside the safe circle below.
+LUMINOR_FIT = (0.97, 15.2, 16.2)
+
 TEST_RUNNER = place_outline(T_800 + [[(x + T_ADVANCE, y, on) for x, y, on in c] for c in R_800], TR_CAP)
 
 
@@ -153,7 +157,7 @@ def flatten(contour, steps=16):
     return polygon[:-1]
 
 
-def svg(points, tile=True, dark=False, corner=5):
+def svg(points, tile=True, dark=False, corner=5, fit=None):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">']
     if tile:
         rx = f' rx="{corner:g}"' if corner else ""
@@ -161,12 +165,18 @@ def svg(points, tile=True, dark=False, corner=5):
         if dark:
             parts.append(f'<rect x="0.5" y="0.5" width="31" height="31" rx="4.5" fill="none" stroke="{BORDER_DARK}"/>')
     colour = SIGNAL_DARK if dark else SIGNAL
+    if fit:  # the mark scaled by s about the tile's centre after moving (cx, cy) there, its stroke with it
+        scale, cx, cy = fit
+        parts.append(f'<g transform="matrix({scale:g} 0 0 {scale:g} {round(16 - scale * cx, 4):g} '
+                     f'{round(16 - scale * cy, 4):g})">')
     if is_stroke(points):
         parts.append(f'<path d="{path_d(points)}" fill="none" stroke="{colour}" stroke-width="{STROKE:g}"/>')
     elif is_outline(points):
         parts.append(f'<path d="{outline_d(points)}" fill="{colour}"/>')
     else:
         parts.append(f'<path d="{polygons_d(points)}" fill="{colour}"/>')
+    if fit:
+        parts.append("</g>")
     return "".join(parts) + "</svg>\n"
 
 
@@ -244,7 +254,7 @@ def rgb(hex_colour):
     return np.array([int(hex_colour[i:i + 2], 16) for i in (1, 3, 5)], dtype=float)
 
 
-def render(size, points, tile, dark, background, corner=5):
+def render(size, points, tile, dark, background, corner=5, fit=None):
     colour = np.zeros((size, size, 3))
     alpha = np.zeros((size, size))
 
@@ -268,6 +278,10 @@ def render(size, points, tile, dark, background, corner=5):
     else:
         pieces = stroke_pieces(points) if is_stroke(points) else points
         inside = lambda x, y: np.logical_or.reduce([convex(x, y, piece) for piece in pieces])  # noqa: E731
+    if fit:
+        scale, cx, cy = fit
+        unfitted = inside
+        inside = lambda x, y: unfitted(cx + (x - 16) / scale, cy + (y - 16) / scale)  # noqa: E731
     over(coverage(size, inside), SIGNAL_DARK if dark else SIGNAL)
     rgba = np.dstack([np.round(colour), np.round(alpha * 255)]).astype(np.uint8)
     return rgba
@@ -314,15 +328,17 @@ APP_ICON_SIZES = (180, 192, 512)
 SAFE_RADIUS = 0.4 * 32
 
 
-def write_full_bleed(folder, name, polygons, sizes=APP_ICON_SIZES):
+def write_full_bleed(folder, name, polygons, sizes=APP_ICON_SIZES, fit=None):
     """The app icon: the mark on a square tile, as an SVG and PNGs at the app icon sizes."""
-    furthest = max(((p[0] - 16) ** 2 + (p[1] - 16) ** 2) ** 0.5 for polygon in polygons for p in polygon)
+    outline = stroke_pieces(polygons) if is_stroke(polygons) else polygons
+    scale, cx, cy = fit or (1, 16, 16)
+    furthest = max(scale * ((p[0] - cx) ** 2 + (p[1] - cy) ** 2) ** 0.5 for polygon in outline for p in polygon)
     assert furthest <= SAFE_RADIUS, f"the mark reaches {furthest:.2f} from the centre, beyond the safe zone"
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "png").mkdir(exist_ok=True)
-    (folder / f"{name}-full-bleed.svg").write_text(svg(polygons, corner=0), encoding="utf-8")
+    (folder / f"{name}-full-bleed.svg").write_text(svg(polygons, corner=0, fit=fit), encoding="utf-8")
     for size in sizes:
-        rgba = render(size, polygons, tile=True, dark=False, background=None, corner=0)
+        rgba = render(size, polygons, tile=True, dark=False, background=None, corner=0, fit=fit)
         (folder / "png" / f"{name}-full-bleed-{size}.png").write_bytes(png(rgba))
 
 
@@ -370,5 +386,6 @@ if __name__ == "__main__":
     write(HERE / "kepler", "kepler", KEPLER)
     write_full_bleed(HERE / "kepler", "kepler", KEPLER)
     (HERE / "preview.png").write_bytes(png(preview()))
+    write_full_bleed(HERE / "luminor", "luminor", LUMINOR, sizes=(180, 192, 200, 512, 1024), fit=LUMINOR_FIT)
     write_full_bleed(HERE / "test-runner", "test-runner", TEST_RUNNER, sizes=(200, 512, 1024))
     (HERE / "test-runner" / "preview.png").write_bytes(png(preview_full_bleed(TEST_RUNNER)))
