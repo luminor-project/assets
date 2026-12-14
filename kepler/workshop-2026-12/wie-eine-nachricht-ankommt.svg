@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif">
+<title id="title">Wie eine Nachricht ankommt</title>
+<desc id="description">Nachrichten kommen per E-Mail, Telegram, neu per WhatsApp und per Telefon, wo jetzt auch Gespräche ankommen, nicht nur der Anrufbeantworter. In Kepler werden sie zu einem Fall mit Priorität: Sofort, Wichtig, Normal oder Niedrig. Das Team antwortet aus dem Fall auf dem Kanal, über den die Person erreichbar ist. Dass Lumi Antworten als Entwürfe vorbereitet, ist eingebaut und auf Produktion ausgeschaltet, bis die Eigentümer entscheiden.</desc>
+<rect width="1200" height="640" fill="#fbfaf5"/>
+<rect width="1200" height="112" fill="#10283e"/>
+<text x="56" y="66" text-anchor="start" font-size="40" font-weight="700" fill="white">Wie eine Nachricht ankommt</text>
+<text x="56" y="96" text-anchor="start" font-size="19" font-weight="400" fill="#d9e7ef">Kepler auf Produktion, Stand 14. Dezember 2026</text>
+<text x="1144" y="64" text-anchor="end" font-size="15" font-weight="700" fill="#74e2c6">LUMINOR KEPLER</text>
+<text x="60" y="160" text-anchor="start" font-size="15" font-weight="700" fill="#40586a">WOHER</text>
+<rect x="60" y="182" width="260" height="60" rx="14" fill="white" stroke="#10283e" stroke-width="3"/>
+<text x="84" y="220" text-anchor="start" font-size="22" font-weight="700" fill="#10283e">E-Mail</text>
+<path d="M320 212C395.0 212 395.0 330 458 330" fill="none" stroke="#10283e" stroke-width="3"/>
+<path d="M456 323L470 330L456 337Z" fill="#10283e"/>
+<rect x="60" y="266" width="260" height="60" rx="14" fill="white" stroke="#10283e" stroke-width="3"/>
+<text x="84" y="304" text-anchor="start" font-size="22" font-weight="700" fill="#10283e">Telegram</text>
+<path d="M320 296C395.0 296 395.0 330 458 330" fill="none" stroke="#10283e" stroke-width="3"/>
+<path d="M456 323L470 330L456 337Z" fill="#10283e"/>
+<rect x="60" y="350" width="260" height="60" rx="14" fill="white" stroke="#10283e" stroke-width="3"/>
+<text x="84" y="388" text-anchor="start" font-size="22" font-weight="700" fill="#10283e">WhatsApp</text>
+<rect x="250" y="370" width="46" height="24" rx="12" fill="#ffd05d" stroke="#10283e" stroke-width="2"/>
+<text x="273" y="387" text-anchor="middle" font-size="14" font-weight="700" fill="#10283e">neu</text>
+<path d="M320 380C395.0 380 395.0 330 458 330" fill="none" stroke="#10283e" stroke-width="3"/>
+<path d="M456 323L470 330L456 337Z" fill="#10283e"/>
+<rect x="60" y="434" width="260" height="60" rx="14" fill="white" stroke="#10283e" stroke-width="3"/>
+<text x="84" y="464" text-anchor="start" font-size="22" font-weight="700" fill="#10283e">Telefon</text>
+<text x="84" y="484" text-anchor="start" font-size="14" font-weight="400" fill="#40586a">jetzt auch Gespräche</text>
+<rect x="250" y="454" width="46" height="24" rx="12" fill="#ffd05d" stroke="#10283e" stroke-width="2"/>
+<text x="273" y="471" text-anchor="middle" font-size="14" font-weight="700" fill="#10283e">neu</text>
+<path d="M320 464C395.0 464 395.0 330 458 330" fill="none" stroke="#10283e" stroke-width="3"/>
+<path d="M456 323L470 330L456 337Z" fill="#10283e"/>
+<text x="470" y="160" text-anchor="start" font-size="15" font-weight="700" fill="#40586a">IN KEPLER</text>
+<rect x="470" y="182" width="330" height="296" rx="14" fill="white" stroke="#10283e" stroke-width="4"/>
+<text x="498" y="228" text-anchor="start" font-size="28" font-weight="700" fill="#10283e">Ein Fall</text>
+<text x="498" y="260" text-anchor="start" font-size="17" font-weight="400" fill="#40586a">mit Beteiligten, Gespräch und Frist</text>
+<rect x="728" y="281" width="46" height="24" rx="12" fill="#ffd05d" stroke="#10283e" stroke-width="2"/>
+<text x="751" y="298" text-anchor="middle" font-size="14" font-weight="700" fill="#10283e">neu</text>
+<text x="498" y="300" text-anchor="start" font-size="18" font-weight="700" fill="#10283e">Priorität</text>
+<rect x="498" y="318" width="160" height="30" rx="15" fill="#ffac80" stroke="#10283e" stroke-width="2"/>
+<text x="578" y="339" text-anchor="middle" font-size="16" font-weight="700" fill="#10283e">Sofort</text>
+<rect x="498" y="356" width="160" height="30" rx="15" fill="#ffd05d" stroke="#10283e" stroke-width="2"/>
+<text x="578" y="377" text-anchor="middle" font-size="16" font-weight="700" fill="#10283e">Wichtig</text>
+<rect x="498" y="394" width="160" height="30" rx="15" fill="#d9e7ef" stroke="#10283e" stroke-width="2"/>
+<text x="578" y="415" text-anchor="middle" font-size="16" font-weight="700" fill="#10283e">Normal</text>
+<rect x="498" y="432" width="160" height="30" rx="15" fill="#fbfaf5" stroke="#10283e" stroke-width="2"/>
+<text x="578" y="453" text-anchor="middle" font-size="16" font-weight="700" fill="#10283e">Niedrig</text>
+<path d="M800 330C850.0 330 850.0 330 888 330" fill="none" stroke="#10283e" stroke-width="3"/>
+<path d="M886 323L900 330L886 337Z" fill="#10283e"/>
+<text x="900" y="160" text-anchor="start" font-size="15" font-weight="700" fill="#40586a">ANTWORT</text>
+<rect x="900" y="262" width="244" height="136" rx="14" fill="#74e2c6" stroke="#10283e" stroke-width="4"/>
+<text x="924" y="304" text-anchor="start" font-size="22" font-weight="700" fill="#10283e">Ihr Team antwortet</text>
+<text x="924" y="336" text-anchor="start" font-size="17" font-weight="400" fill="#10283e">aus dem Fall, auf dem</text>
+<text x="924" y="360" text-anchor="start" font-size="17" font-weight="400" fill="#10283e">Kanal, über den die</text>
+<text x="924" y="384" text-anchor="start" font-size="17" font-weight="400" fill="#10283e">Person erreichbar ist</text>
+<rect x="470" y="512" width="674" height="84" rx="14" fill="none" stroke="#40586a" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="496" y="548" text-anchor="start" font-size="20" font-weight="700" fill="#40586a">Lumi bereitet Antworten als Entwürfe vor</text>
+<text x="496" y="576" text-anchor="start" font-size="17" font-weight="400" fill="#40586a">eingebaut, auf Produktion ausgeschaltet, bis die Eigentümer entscheiden</text>
+</svg>
