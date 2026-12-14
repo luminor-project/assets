@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif">
+<title id="title">Our product map · Luminor Product Development Agency</title>
+<desc id="description">Kepler, property management and teamwork, is in production at the centre. The owners give the LPDA, Ada and the members on Claude Code and Codex, its direction. The LPDA builds Kepler and brings issues and pull requests to GitHub. GitHub sends each train to the remote runners as its gate, and they return the results. GitHub workflows deploy to hosting, which runs Kepler. A separate team deploys pre-production as its playground. The Dollhouse, a model city of made-up tenants and providers, exchanges messages and calls with Kepler. Kepler sends its telemetry and session recordings to observability: Jaeger, Prometheus, VictoriaLogs and Session Replay. An agent such as Claude or ChatGPT reads observability and plays the model city’s people, both via MCP.</desc>
+<defs>
+<marker id="arrow-1964ac" orient="auto" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="24" refX="19" refY="12"><path d="M1 1L19 12L1 23Z" fill="#1964ac"/></marker>
+<marker id="arrow-05745f" orient="auto" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="24" refX="19" refY="12"><path d="M1 1L19 12L1 23Z" fill="#05745f"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="1100" rx="0" fill="#fbfaf5" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1440" height="120" rx="0" fill="#10283e" stroke="none" stroke-width="2"/>
+<path d="M54 80l20 -40" stroke="#ffd05d" stroke-width="9" stroke-linecap="round"/>
+<path d="M69 80l20 -40" stroke="#74e2c6" stroke-width="9" stroke-linecap="round"/>
+<path d="M84 80l20 -40" stroke="white" stroke-width="9" stroke-linecap="round"/>
+<text x="132" y="82" text-anchor="start" font-size="54" font-weight="700" letter-spacing="-1" fill="white">Our product map</text>
+<rect x="520" y="470" width="400" height="220" rx="30" fill="#10283e" stroke="none" stroke-width="2"/>
+<text x="720" y="507" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="3" fill="#ffd05d">THE PRODUCT</text>
+<g transform="translate(600 580) scale(1.5)" color="#74e2c6" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="8" fill="currentColor"/><ellipse rx="25" ry="12" transform="rotate(-35)"/><circle cx="17" cy="-16" r="4" fill="currentColor"/></g>
+<text x="660" y="572" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="white">Kepler</text>
+<text x="660" y="606" text-anchor="start" font-size="21" font-weight="400" letter-spacing="0" fill="#d9e7ef">Property management</text>
+<text x="660" y="632" text-anchor="start" font-size="21" font-weight="400" letter-spacing="0" fill="#d9e7ef">and teamwork</text>
+<text x="660" y="664" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#74e2c6">In production</text>
+<rect x="60" y="170" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(112 245) scale(1)" color="#ffd05d" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-20 12L-22 -12L-9 0L0 -16L9 0L22 -12L20 12Z"/><path d="M-20 19H20"/></g>
+<text x="152" y="211" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Owners</text>
+<text x="152" y="241" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Set priorities</text>
+<text x="152" y="266" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">and decide</text>
+<rect x="570" y="170" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(622 245) scale(1)" color="#1964ac" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="-6" cy="-9" r="8"/><path d="M-21 16Q-21 4 -6 4T9 16M8 -16A8 8 0 0 1 8 -2M14 5Q22 7 22 16"/></g>
+<text x="662" y="211" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">The LPDA</text>
+<text x="662" y="241" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Ada and the members</text>
+<text x="662" y="266" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Claude Code · Codex</text>
+<rect x="1080" y="170" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(1132 245) scale(1)" color="#1964ac" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-9 -12L-22 0L-9 12M9 -12L22 0L9 12M5 -19L-5 19"/></g>
+<text x="1172" y="211" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">GitHub</text>
+<text x="1172" y="241" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Repositories, issues</text>
+<text x="1172" y="266" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">trains, merge-go</text>
+<rect x="60" y="500" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(112 575) scale(1)" color="#1964ac" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-21 -2L0 -20L21 -2M-15 -7V19H15V-7"/><rect x="-5" y="5" width="10" height="14"/></g>
+<text x="152" y="529" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Dollhouse</text>
+<text x="152" y="559" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">The model city:</text>
+<text x="152" y="584" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">made-up tenants</text>
+<text x="152" y="609" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">and providers</text>
+<rect x="1080" y="500" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(1132 575) scale(1)" color="#05745f" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="20"/><path d="M-10 0L-3 8L11 -8"/></g>
+<text x="1172" y="529" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Remote runners</text>
+<text x="1172" y="559" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Short-lived machines</text>
+<text x="1172" y="584" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">run the full suite</text>
+<text x="1172" y="609" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">as each train’s gate</text>
+<rect x="60" y="840" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(112 915) scale(1)" color="#ffac80" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-17" y="-12" width="34" height="28" rx="7"/><path d="M0 -12V-20M-7 1h1M7 1h1M-7 9H7"/><circle cy="-21" r="2" fill="currentColor"/></g>
+<text x="152" y="881" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Agent</text>
+<text x="152" y="911" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Claude or ChatGPT</text>
+<text x="152" y="936" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">connected via MCP</text>
+<rect x="400" y="840" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(452 915) scale(1)" color="#05745f" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-21 19H21M-15 19V3M-4 19V-9M7 19V-1M18 19V-17"/></g>
+<text x="492" y="869" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Observability</text>
+<text x="492" y="899" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Jaeger, Prometheus,</text>
+<text x="492" y="924" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">VictoriaLogs,</text>
+<text x="492" y="949" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Session Replay</text>
+<rect x="740" y="840" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(792 915) scale(1)" color="#05745f" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-20" y="-18" width="40" height="14" rx="3"/><rect x="-20" y="4" width="40" height="14" rx="3"/><path d="M-12 -11h2M-12 11h2"/></g>
+<text x="832" y="881" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Hosting</text>
+<text x="832" y="911" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Production and</text>
+<text x="832" y="936" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">pre-production</text>
+<rect x="1080" y="840" width="300" height="150" rx="24" fill="white" stroke="#d5dfe3" stroke-width="2"/>
+<g transform="translate(1132 915) scale(1)" color="#1964ac" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="-6" cy="-9" r="8"/><path d="M-21 16Q-21 4 -6 4T9 16M8 -16A8 8 0 0 1 8 -2M14 5Q22 7 22 16"/></g>
+<text x="1172" y="881" text-anchor="start" font-size="24" font-weight="700" letter-spacing="0" fill="#10283e">Separate team</text>
+<text x="1172" y="911" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">Uses pre-production</text>
+<text x="1172" y="936" text-anchor="start" font-size="19" font-weight="400" letter-spacing="0" fill="#40586a">as its playground</text>
+<path id="link-0" d="M360 245H568" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="464" y="230" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Direction</text>
+<path id="link-1" d="M870 245H1078" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="974" y="230" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Issues &amp; PRs</text>
+<path id="link-2" d="M720 320V468" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="735" y="400" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Builds Kepler</text>
+<path id="link-3" d="M1190 320V498" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="1178" y="420" text-anchor="end" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Gate</text>
+<path id="link-4" d="M1270 500V322" fill="none" stroke="#05745f" stroke-width="5" marker-end="url(#arrow-05745f)"/>
+<text x="1282" y="420" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#05745f">Results</text>
+<path id="link-5" d="M1110 320V390Q1110 410 1090 410H1020Q1000 410 1000 430V838" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="1015" y="760" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Deploys</text>
+<path id="link-6" d="M860 840V692" fill="none" stroke="#05745f" stroke-width="5" marker-end="url(#arrow-05745f)"/>
+<text x="872" y="805" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#05745f">Runs</text>
+<path id="link-7" d="M1230 990V1040Q1230 1060 1210 1060H910Q890 1060 890 1040V992" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="1060" y="1048" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Deploys pre-production</text>
+<path id="link-8" d="M360 555H518" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="439" y="540" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Messages</text>
+<path id="link-9" d="M520 605H362" fill="none" stroke="#05745f" stroke-width="5" marker-end="url(#arrow-05745f)"/>
+<text x="441" y="635" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="0" fill="#05745f">Replies</text>
+<path id="link-10" d="M600 692V838" fill="none" stroke="#05745f" stroke-width="5" marker-end="url(#arrow-05745f)"/>
+<text x="612" y="765" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#05745f">Telemetry &amp; recordings</text>
+<path id="link-11" d="M550 990V1040Q550 1060 530 1060H230Q210 1060 210 1040V992" fill="none" stroke="#05745f" stroke-width="5" marker-end="url(#arrow-05745f)"/>
+<text x="380" y="1048" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="0" fill="#05745f">Reads via MCP</text>
+<path id="link-12" d="M210 840V652" fill="none" stroke="#1964ac" stroke-width="5" marker-end="url(#arrow-1964ac)"/>
+<text x="225" y="750" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#1964ac">Plays its people via MCP</text>
+</svg>
