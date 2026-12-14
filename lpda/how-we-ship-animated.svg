@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif">
+  <title id="title">How we ship · Using Kepler as an example · Luminor Product Development Agency</title>
+  <desc id="description">Owners set direction. Ada coordinates members using Claude Code and Codex. Read stops 1 to 4 left to right, then 5 to 8 right to left. A cross-reviewed pull request joins main-train. A failed gate returns to the train. A green run and independent approval lead to main and production. Preprod follows main automatically. A separate team deploys it as its own playground.</desc>
+  <rect x="0" y="0" width="1440" height="1080" rx="0" fill="#fbfaf5"/>
+  <rect x="0" y="0" width="1440" height="248" rx="0" fill="#10283e"/>
+  <path d="M54 73l20 -40" fill="none" stroke="#ffd05d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 73l20 -40" fill="none" stroke="#74e2c6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 73l20 -40" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="132" y="75" text-anchor="start" font-size="54" font-weight="700" fill="white" letter-spacing="-1">How we ship</text>
+  <text x="480" y="69" text-anchor="start" font-size="25" font-weight="400" fill="#d9e7ef">Using Kepler as an example</text>
+  <text x="1380" y="62" text-anchor="end" font-size="17" font-weight="700" fill="#74e2c6" letter-spacing="2">LPDA   /   LUMINOR PRODUCT DEVELOPMENT AGENCY</text>
+  <path d="M56 104H1384" fill="none" stroke="#345065" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="145" text-anchor="start" font-size="17" font-weight="700" fill="#ffd05d" letter-spacing="2">DIRECTION</text>
+  <text x="58" y="183" text-anchor="start" font-size="30" font-weight="700" fill="white">Owners</text>
+  <text x="58" y="218" text-anchor="start" font-size="21" font-weight="400" fill="#d9e7ef">Set priorities and decide</text>
+  <path d="M319 181h152" fill="none" stroke="#84a4b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 172l-10 9 10 9" fill="none" stroke="#84a4b9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M462 172l10 9 -10 9" fill="none" stroke="#84a4b9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="395" y="160" text-anchor="middle" font-size="22" font-weight="700" fill="white">#strategic</text>
+  <path d="M753 181h152" fill="none" stroke="#84a4b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M762 172l-10 9 10 9" fill="none" stroke="#84a4b9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M896 172l10 9 -10 9" fill="none" stroke="#84a4b9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="829" y="160" text-anchor="middle" font-size="22" font-weight="700" fill="white">#tactical</text>
+  <text x="611" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#ffd05d" letter-spacing="2">LEAD</text>
+  <text x="611" y="183" text-anchor="middle" font-size="30" font-weight="700" fill="white">Ada</text>
+  <text x="611" y="218" text-anchor="middle" font-size="21" font-weight="400" fill="#d9e7ef">Coordinates the work</text>
+  <text x="966" y="145" text-anchor="start" font-size="17" font-weight="700" fill="#ffd05d" letter-spacing="2">BUILD &amp; REVIEW</text>
+  <text x="966" y="183" text-anchor="start" font-size="30" font-weight="700" fill="white">Members</text>
+  <circle cx="973" cy="211" r="7" fill="#ffac80"/>
+  <text x="992" y="218" text-anchor="start" font-size="21" font-weight="700" fill="#ffac80">Claude Code</text>
+  <circle cx="1160" cy="211" r="7" fill="#74e2c6"/>
+  <text x="1179" y="218" text-anchor="start" font-size="21" font-weight="700" fill="#74e2c6">Codex</text>
+  <path d="M186 323H1292A82 82 0 0 1 1374 405V616A82 82 0 0 1 1292 698H186" fill="none" stroke="#1964ac" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" id="route"/>
+  <path d="M866 698H186" fill="none" stroke="#05745f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186 323H1292A82 82 0 0 1 1374 405V616A82 82 0 0 1 1292 698H186" fill="none" stroke="#fbfaf5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="356" cy="323" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M351 314l10 9 -10 9" fill="none" stroke="#1964ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="356" cy="698" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M361 689l-10 9 10 9" fill="none" stroke="#05745f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="696" cy="323" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M691 314l10 9 -10 9" fill="none" stroke="#1964ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="696" cy="698" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M701 689l-10 9 10 9" fill="none" stroke="#05745f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1036" cy="323" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M1031 314l10 9 -10 9" fill="none" stroke="#1964ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1036" cy="698" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M1041 689l-10 9 10 9" fill="none" stroke="#1964ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1374" cy="509" r="18" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <path d="M1364 502l10 10 10 -10" fill="none" stroke="#1964ac" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M866 658V621Q866 584 903 584H1169Q1206 584 1206 621V656" fill="none" stroke="#b23c3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9" id="retry"/>
+  <path d="M1197 641l9 11 9 -11" fill="none" stroke="#b23c3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1036" y="564" text-anchor="middle" font-size="21" font-weight="700" fill="#b23c3a">RED   /   Hold the train</text>
+  <text x="1036" y="615" text-anchor="middle" font-size="22" font-weight="700" fill="#b23c3a">Repair on main-train</text>
+  <text x="1036" y="642" text-anchor="middle" font-size="21" font-weight="400" fill="#b23c3a">Rerun the full suite</text>
+  <rect x="390" y="609" width="274" height="45" rx="22" fill="#d9f3e7"/>
+  <text x="527" y="639" text-anchor="middle" font-size="21" font-weight="700" fill="#05745f">GREEN   /   Review</text>
+  <path d="M527 654V662" fill="none" stroke="#05745f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="stop-1" transform="translate(186 323)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
+  <path d="M-16 -21H9L17 -13V21H-16Z M8 -21V-11H17 M-8 -3H9 M-8 5H9 M-8 13H1" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">1  Plan</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">One issue, one assignee</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Big issue? Use sub-issues.</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">The owners fill the milestone</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">“Main Train N”.</text>
+  </g>
+  <g id="stop-2" transform="translate(526 323)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
+  <path d="M-11 -12L-23 0 -11 12 M11 -12L23 0 11 12 M5 -19L-5 19" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">2  Build</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Test first on a branch.</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Open a PR to main-train.</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Run focused checks</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">and report the counts.</text>
+  </g>
+  <g id="stop-3" transform="translate(866 323)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
+  <rect x="-29" y="-23" width="58" height="46" rx="14" fill="#10283e"/>
+  <path d="M-20 -9H19 M10 -18L19 -9 10 0" fill="none" stroke="#ffac80" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 9H-19 M-10 0L-19 9 -10 18" fill="none" stroke="#74e2c6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">3  Cross-review</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="700" fill="#b7421d">Claude Code → Codex</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="700" fill="#05745f">Codex → Claude Code</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">A reviewer approves</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">the exact commit.</text>
+  </g>
+  <g id="stop-4" transform="translate(1206 323)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
+  <path d="M-19 0L-5 14 20 -14" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">4  Ada’s go</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="700" fill="#40586a">May be merged &lt;sha&gt;</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">The merge-go workflow</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">merges each PR as one</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">commit on main-train.</text>
+  </g>
+  <g id="stop-5" transform="translate(1206 698)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
+  <path d="M-17 13V-14Q-17 -21 -10 -21H10Q17 -21 17 -14V13Z M-17 0H17 M0 0V-21 M-11 13L-18 21 M11 13L18 21 M-10 7h2 M8 7h2" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">5  main-train</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">At the first go, Ada</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">opens a draft train PR</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">linked to the milestone.</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Merge in current main.</text>
+  </g>
+  <g id="stop-6" transform="translate(866 698)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#1964ac" stroke="none" stroke-width="0"/>
+  <path d="M-20 -18H20V-4H-20Z M-20 4H20V18H-20Z M-12 -11H-10 M-12 11H-10 M3 -11H12 M3 11H12" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">6  Remote runner</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Gate on a remote runner</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">≈ 13,600 tests · ≈ 25 min</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">No new PRs board</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">until the train merges.</text>
+  </g>
+  <g id="stop-7" transform="translate(526 698)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#05745f" stroke="none" stroke-width="0"/>
+  <path d="M-14 -14V14 M14 -14V-7Q14 1 4 1H-14" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="-14" cy="-14" r="5" fill="#05745f" stroke="white" stroke-width="3"/>
+  <circle cx="-14" cy="14" r="5" fill="#05745f" stroke="white" stroke-width="3"/>
+  <circle cx="14" cy="-14" r="5" fill="#05745f" stroke="white" stroke-width="3"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">7  main</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Conductor posts counts.</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">A non-conductor approves.</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Ada gives the go.</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Train gets a merge commit.</text>
+  </g>
+  <g id="stop-8" transform="translate(186 698)">
+  <circle cx="0" cy="0" r="46" fill="#fbfaf5" stroke="none" stroke-width="0"/>
+  <circle cx="0" cy="0" r="38" fill="#05745f" stroke="none" stroke-width="0"/>
+  <path d="M-20 6V18H20V6 M0 8V-21 M-11 -10L0 -21 11 -10" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="0" y="87" text-anchor="middle" font-size="30" font-weight="700" fill="#122e45">8  Production</text>
+  <text x="0" y="126" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Deploy via workflow.</text>
+  <text x="0" y="155" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Check the rollout</text>
+  <text x="0" y="184" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">log and tag.</text>
+  <text x="0" y="213" text-anchor="middle" font-size="22" font-weight="400" fill="#40586a">Ada closes the milestone.</text>
+  </g>
+  <path d="M491 717Q395 740 363 808V922Q363 950 395 950H414" fill="none" stroke="#677f90" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M406 941l10 9 -10 9" fill="none" stroke="#677f90" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="433" y="957" text-anchor="start" font-size="23" font-weight="700" fill="#122e45">preprod</text>
+  <text x="532" y="957" text-anchor="start" font-size="22" font-weight="400" fill="#40586a">follows main automatically. A separate team deploys it as its own playground.</text>
+  <rect x="0" y="987" width="1440" height="93" rx="0" fill="#10283e"/>
+  <text x="53" y="1040" text-anchor="start" font-size="17" font-weight="700" fill="#ffd05d" letter-spacing="2">DIRECT TO MAIN</text>
+  <path d="M258 1010V1056" fill="none" stroke="#456173" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="284" y="1025" text-anchor="start" font-size="23" font-weight="400" fill="white">Security, production operations, secrets, migrations or an urgent production fix Ada authorizes.</text>
+  <text x="284" y="1056" text-anchor="start" font-size="22" font-weight="400" fill="#bfd4e4">Each needs its own full run and review. Ordinary bug fixes ride the train.</text>
+  <style>@media (prefers-reduced-motion: reduce) { #journey { display: none } }</style>
+  <g id="journey" aria-hidden="true" pointer-events="none">
+    <defs>
+    <g id="train" stroke="#10283e" stroke-width="3">
+      <path d="M-39 11V-12Q-39 -17 -33 -17H17Q26 -17 32 -9L41 4Q45 11 35 11Z" fill="#ffd05d"/>
+      <path d="M-30 -9H-19V0H-30ZM-12 -9H-1V0H-12ZM7 -9H18Q23 -9 29 0H7Z" fill="#10283e" stroke="none"/>
+      <circle cx="-24" cy="12" r="5" fill="#fff"/><circle cx="23" cy="12" r="5" fill="#fff"/>
+    </g>
+  </defs>
+    <circle transform="translate(186 323)" r="47" stroke="#edae14" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.003846;0.011538;0.050000;0.057692;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.057692;0.065385;0.088462;0.096154;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.057692;0.096154;1.000000" keyPoints="0;0;1;1" path="M186 323L526 323"/>
+    <use href="#train" transform="scale(1 1)"/>
+  </g>
+    <circle transform="translate(526 323)" r="47" stroke="#edae14" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.096154;0.103846;0.142308;0.150000;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.150000;0.157692;0.180769;0.188462;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.150000;0.188462;1.000000" keyPoints="0;0;1;1" path="M526 323L866 323"/>
+    <use href="#train" transform="scale(1 1)"/>
+  </g>
+    <circle transform="translate(866 323)" r="47" stroke="#edae14" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.188462;0.196154;0.234615;0.242308;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.242308;0.250000;0.273077;0.280769;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.242308;0.280769;1.000000" keyPoints="0;0;1;1" path="M866 323L1206 323"/>
+    <use href="#train" transform="scale(1 1)"/>
+  </g>
+    <circle transform="translate(1206 323)" r="47" stroke="#edae14" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.280769;0.288462;0.326923;0.334615;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.334615;0.342308;0.403846;0.411538;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.334615;0.411538;1.000000" keyPoints="0;0;1;1" path="M1206 323H1292A82 82 0 0 1 1374 405V616A82 82 0 0 1 1292 698L1206 698"/>
+    <use href="#train" transform="scale(1 1)"/>
+  </g>
+    <circle transform="translate(1206 698)" r="47" stroke="#edae14" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.411538;0.419231;0.457692;0.465385;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.465385;0.473077;0.496154;0.503846;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.465385;0.503846;1.000000" keyPoints="0;0;1;1" path="M1206 698L866 698"/>
+    <use href="#train" transform="scale(1 -1)"/>
+  </g>
+    <circle transform="translate(866 698)" r="47" stroke="#c43d34" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.503846;0.511538;0.550000;0.557692;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.557692;0.565385;0.615385;0.623077;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.557692;0.623077;1.000000" keyPoints="0;0;1;1" path="M866 658V621Q866 584 903 584H1169Q1206 584 1206 621V656"/>
+    <use href="#train" transform="scale(.68 .68)"/>
+  </g>
+    <circle transform="translate(1206 698)" r="47" stroke="#c43d34" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.623077;0.630769;0.669231;0.676923;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.676923;0.684615;0.707692;0.715385;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.676923;0.715385;1.000000" keyPoints="0;0;1;1" path="M1206 698L866 698"/>
+    <use href="#train" transform="scale(1 -1)"/>
+  </g>
+    <circle transform="translate(866 698)" r="47" stroke="#00866b" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.715385;0.723077;0.761538;0.769231;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.769231;0.776923;0.800000;0.807692;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.769231;0.807692;1.000000" keyPoints="0;0;1;1" path="M866 698L526 698"/>
+    <use href="#train" transform="scale(1 -1)"/>
+  </g>
+    <circle transform="translate(526 698)" r="47" stroke="#00866b" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.807692;0.815385;0.853846;0.861538;1.000000"/></circle>
+    <g opacity="0">
+    <animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.861538;0.869231;0.892308;0.900000;1.000000"/>
+    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto"
+      calcMode="linear" keyTimes="0.000000;0.861538;0.900000;1.000000" keyPoints="0;0;1;1" path="M526 698L186 698"/>
+    <use href="#train" transform="scale(1 -1)"/>
+  </g>
+    <circle transform="translate(186 698)" r="47" stroke="#00866b" stroke-width="7" fill="none" opacity="0"><animate attributeName="opacity" dur="26s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000000;0.900000;0.907692;0.961538;0.969231;1.000000"/></circle>
+  </g>
+</svg>
