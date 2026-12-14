@@ -68,10 +68,11 @@ def is_stroke(mark):
     return isinstance(mark[0][0], (int, float))
 
 
-def svg(points, tile=True, dark=False):
+def svg(points, tile=True, dark=False, corner=5):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">']
     if tile:
-        parts.append(f'<rect width="32" height="32" rx="5" fill="{PRIMARY}"/>')
+        rx = f' rx="{corner:g}"' if corner else ""
+        parts.append(f'<rect width="32" height="32"{rx} fill="{PRIMARY}"/>')
         if dark:
             parts.append(f'<rect x="0.5" y="0.5" width="31" height="31" rx="4.5" fill="none" stroke="{BORDER_DARK}"/>')
     colour = SIGNAL_DARK if dark else SIGNAL
@@ -141,7 +142,7 @@ def rgb(hex_colour):
     return np.array([int(hex_colour[i:i + 2], 16) for i in (1, 3, 5)], dtype=float)
 
 
-def render(size, points, tile, dark, background):
+def render(size, points, tile, dark, background, corner=5):
     colour = np.zeros((size, size, 3))
     alpha = np.zeros((size, size))
 
@@ -155,7 +156,7 @@ def render(size, points, tile, dark, background):
     if background:
         over(np.ones((size, size)), background)
     if tile:
-        over(coverage(size, lambda x, y: rounded_rect(x, y, 0, 0, 32, 5)), PRIMARY)
+        over(coverage(size, lambda x, y: rounded_rect(x, y, 0, 0, 32, corner)), PRIMARY)
         if dark:
             over(coverage(size, lambda x, y: rounded_rect(x, y, 0, 0, 32, 5) & ~rounded_rect(x, y, 1, 1, 30, 4)),
                  BORDER_DARK)
@@ -200,6 +201,23 @@ def write(folder, name, points):
             (pngs / f"{file}.png").write_bytes(png(render(size, points, background=background, **options)))
 
 
+# App icons: the platform rounds or masks the square itself (iOS, iPadOS, macOS; Android's maskable icons), so the
+# tile is full-bleed, without corners of its own. A maskable icon may lose everything outside a circle of 40% of its
+# size around the centre; the K stays inside it.
+APP_ICON_SIZES = (180, 192, 512)
+SAFE_RADIUS = 0.4 * 32
+
+
+def write_full_bleed(folder, name, polygons):
+    """The app icon: the mark on a square tile, as an SVG and PNGs at the app icon sizes."""
+    furthest = max(((x - 16) ** 2 + (y - 16) ** 2) ** 0.5 for polygon in polygons for x, y in polygon)
+    assert furthest <= SAFE_RADIUS, f"the mark reaches {furthest:.2f} from the centre, beyond the safe zone"
+    (folder / f"{name}-full-bleed.svg").write_text(svg(polygons, corner=0), encoding="utf-8")
+    for size in APP_ICON_SIZES:
+        rgba = render(size, polygons, tile=True, dark=False, background=None, corner=0)
+        (folder / "png" / f"{name}-full-bleed-{size}.png").write_bytes(png(rgba))
+
+
 def preview():
     """The Luminor logo and the Kepler K at 16, 32 and 64 px, on a light and a dark page."""
     marks = [LUMINOR, KEPLER]
@@ -224,4 +242,5 @@ def preview():
 if __name__ == "__main__":
     write(HERE / "luminor", "luminor", LUMINOR)
     write(HERE / "kepler", "kepler", KEPLER)
+    write_full_bleed(HERE / "kepler", "kepler", KEPLER)
     (HERE / "preview.png").write_bytes(png(preview()))
