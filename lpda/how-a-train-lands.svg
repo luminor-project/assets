@@ -64,7 +64,7 @@
 <path d="M-19 18V-17H19V18M-19 -6H19M-9 -16l-7 9M6 -16l-7 9M18 -16l-6 9" fill="none" stroke="white" stroke-width="4" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text x="1120" y="416" text-anchor="middle" font-size="29" font-weight="700" letter-spacing="0" fill="#10283e">3  Run the gate</text>
-<text x="1120" y="452" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Ada opens train-main-17 to main.</text>
+<text x="1120" y="452" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Ada opens PR train-main-17 to main.</text>
 <text x="1120" y="481" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">Test its exact head on a remote runner.</text>
 <text x="1120" y="510" text-anchor="middle" font-size="22" font-weight="400" letter-spacing="0" fill="#345065">A failure stops the train.</text>
 <rect x="55" y="539" width="1240" height="115" rx="18" fill="#fce9e2"/>
